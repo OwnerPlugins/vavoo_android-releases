@@ -1,6 +1,6 @@
 # Vavoo Stream – Android
 
-**Android app by Qu4k3** · ![version](https://img.shields.io/badge/version-1.3.9-8b3fd9) ![Android](https://img.shields.io/badge/Android-5.0%2B-3fdc8e) ![TV](https://img.shields.io/badge/Android%20TV-ready-5a8cff)
+**Android app by Qu4k3** · ![version](https://img.shields.io/badge/version-1.4.0-8b3fd9) ![Android](https://img.shields.io/badge/Android-5.0%2B-3fdc8e) ![TV](https://img.shields.io/badge/Android%20TV-ready-5a8cff)
 
 Live TV from Vavoo / Kool.to on your Android **phone, tablet and Android TV box** – a
 complete TV app: preview window, programme guide, recordings, pause live TV, multi-view,
@@ -55,6 +55,16 @@ Real screenshots (Android emulator, live channels from the Vavoo catalog).
 | ![Recordings](screen/recordings.jpg) | ![Parental control](screen/parental.jpg) |
 | **Orbit theme** | **Settings** |
 | ![Orbit theme](screen/theme-orbit.jpg) | ![Settings](screen/settings.jpg) |
+
+## What's new in 1.4
+
+**1.4.0** – easier to use: **"▶ Continue"** at the top of the main menu plays the last channel
+with one OK; on the first start only **your own country** is shown (YELLOW shows all);
+**Settings by subject** (General, Channel lists, Player, Parental control & recordings,
+Connection, Backup & help); **recent searches** listed before you type; recently watched can be
+edited (hold OK); stream errors in plain words; Back / Exit is never the first choice with the
+D-pad, so an extra OK doesn't close the app; updates looked for every 3 hours. When Vavoo's
+catalog fails, vavoo.to's own channel index keeps the list going (no token needed).
 
 ## What's new in 1.3
 
